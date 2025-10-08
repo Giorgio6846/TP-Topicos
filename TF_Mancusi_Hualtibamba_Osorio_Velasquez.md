@@ -172,9 +172,9 @@ En el caso del modelo B, este es un modelo de recursos paralelos no idénticos, 
 * Cada componente tiene base\_duration y un conjunto de alternativas alts con coeficientes por máquina  
 *  En el código, la duración efectiva es:  
   
-  $$
-  \sum_{i \in \text{Ops}_r} \text{demand}_{i,r} \cdot \text{active}_{i,t} \leq \text{capacity}_r, \quad \forall r, \forall t
-  $$​ 
+$$ 
+\sum_{i \in \text{Ops}_r} \text{demand}_{i,r} \cdot \text{active}_{i,t} \leq \text{capacity}_r, \quad \forall r, \forall t
+$$​ 
 
 De modo que un coeficiente \< 1 produce una tarea más corta (máquina más rápida en esta implementación).
 
